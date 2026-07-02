@@ -1,0 +1,185 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+/* =============================
+      HERO INICIAL VIDEO
+============================= */
+
+.hero {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.7);
+    animation: eyeOpen 2.5s ease-out forwards,
+               eyeZoom 7s ease-in-out forwards;
+}
+
+@keyframes eyeOpen {
+    0% { clip-path: ellipse(0% 0% at 50% 50%); }
+    40%{ clip-path: ellipse(70% 10% at 50% 50%); }
+    100%{ clip-path: ellipse(100% 100% at 50% 50%); }
+}
+
+@keyframes eyeZoom {
+    0% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    opacity: 0;
+    animation: textAppear 1s ease-out forwards;
+    animation-delay: 2.5s;
+}
+
+@keyframes textAppear {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-title {
+    font-size: 60px;
+    text-shadow: 0 0 20px black;
+}
+
+.hero-subtitle {
+    font-size: 22px;
+    opacity: .9;
+}
+
+/* =============================
+      SECCIÓN CON FONDO EYES
+============================= */
+
+.section {
+    height: 100vh;
+    position: relative;
+    padding-top: 90px;
+}
+
+/* Fondo de eyes.jpg */
+.eyes-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../img/eyess.jpg") center/cover no-repeat;
+    filter: brightness(0.35);
+    z-index: 0;
+}
+
+
+
+/* =============================
+      CARRUSELES INFINITOS
+============================= */
+
+.carousel {
+    width: 100%;
+    overflow: hidden;
+    margin: 55px 0;
+    position: relative;
+    z-index: 2;
+}
+
+.track {
+    display: flex;
+    width: max-content;
+}
+
+.track img {
+    width: 260px;     /* más angosto */
+    height: 320px;    /* más alto: rectángulo vertical */
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 12px;
+}
+
+.track img {
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 12px;
+
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+/* Hover suave */
+.track img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    z-index: 5;
+}
+
+
+/* Carrusel 1 derecha */
+.track-right {
+    animation: moveRight 25s linear infinite;
+}
+
+/* Carrusel 2 izquierda */
+.track-left {
+    animation: moveLeft 25s linear infinite;
+}
+
+@keyframes moveRight {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+@keyframes moveLeft {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+}
+
+/* =============================
+      IMAGE VIEWER (CLICK)
+============================= */
+
+.image-viewer {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+
+    z-index: 999;
+}
+
+.image-viewer.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.image-viewer img {
+    max-width: 80%;
+    max-height: 85%;
+    border-radius: 15px;
+
+    transform: scale(0.8);
+    transition: transform 0.4s ease;
+}
+
+.image-viewer.show img {
+    transform: scale(1);
+}

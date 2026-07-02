@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justin Soto Loa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+</head>
+    <title>JUSTIN | Web Developer</title>
+    
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="icon" type="img/logo.ico" href="img/logo.png">
+    
+<body>
+
+    
+
+    <header class="navbar">
+    <div class="logo">Justin</div>
+
+    <nav id="mainNav">
+        <a href="#" data-i18n="navInicio">Inicio</a>
+        <a href="#about-me-section" data-i18n="navAbout">Acerca de Mi</a>
+        <a href="#projects-section" data-i18n="navProjects">Proyectos</a>     
+        <a href="#services-section" class="btn-contact" data-i18n="navServices">Servicios</a> 
+        <a href="CERTIFICADOS/index.html" data-i18n="navCert">Certificados</a>
+    </nav>
+
+    <div class="navbar-right">
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Cambiar idioma">
+            <span class="lang-opt is-active" data-lang-label="es">ES</span>
+            <span class="lang-sep">/</span>
+            <span class="lang-opt" data-lang-label="en">EN</span>
+        </button>
+
+        <a href="#" onclick="pedirContrasena()" class="btn-contact btn-small" data-i18n="navIntranet">
+            INTRANET
+        </a>
+
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+<div id="navOverlay" class="nav-overlay"></div>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="hero-left-col">
+                    <p class="greeting"><h1 data-i18n="greeting">Hola soy,</h1></p> 
+                    <h1>Justin</h1>
+                    
+                    <div class="hero-actions">
+    <!-- Reemplaza 51999999999 con tu código de país y número (sin el signo +) -->
+    <a href="https://wa.me/51972080420?text=Hola,%20vi%20tu%20portafolio%20y%20me%20gustaría%20contratarte" class="btn-contact btn-orange" target="_blank" data-i18n="hireBtn">Contratar</a> 
+                        <a href="pdf/Justin_Jeanpierre_Soto_Loa_CV.pdf" class="btn-secondary" download="pdf/Justin_Jeanpierre_Soto_Loa_CV.pdf" data-i18n="downloadCV">Descargar CV</a> 
+                        </div>
+
+                    <p class="social-links-text" data-i18n="followMe">Sígueme en:</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/you_888s/" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://github.com/Justinsoto03" target="_blank" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-right-col container"> 
+                     <h1 class="role-line-1">Web</h1>
+                    <h1 class="role-line-2">DEVELOPER</h1>
+                </div>
+            </div>
+            
+            <div class="hero-image-overlay-person"></div> 
+
+            <div class="hero-highlights">
+                <div class="availability-badge">
+                    <span class="availability-dot"></span>
+                    <span class="availability-text" data-i18n="availability">Disponible para nuevos proyectos</span>
+                </div>
+
+                <div class="mini-stats">
+                    <div class="mini-stat">
+                        <strong>3+</strong>
+                        <span data-i18n="miniStatProjects">Proyectos</span>
+                    </div>
+                    <div class="mini-stat">
+                        <strong>5+</strong>
+                        <span data-i18n="miniStatTech">Tecnologías</span>
+                    </div>
+                    <div class="mini-stat">
+                        <strong>100%</strong>
+                        <span data-i18n="miniStatCommitment">Compromiso</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+            <section class="brands-section">
+                <div class="container">
+                    <div class="marquee">
+                        <div class="marquee-track">
+
+                        <span title="HTML5"><i class="fab fa-html5"></i></span>
+                        <span title="CSS3"><i class="fab fa-css3-alt"></i></span>
+                        <span title="PHP"><i class="fab fa-php"></i></span>
+                        <span title="Java"><i class="fab fa-java"></i></span>
+                        <span title="JavaScript"><i class="fab fa-js"></i></span>
+                        <span title="Python"><i class="fab fa-python"></i></span>
+                        <span title="Figma"><i class="fab fa-figma"></i></span>
+        
+                        <span title="HTML5"><i class="fab fa-html5"></i></span>
+                        <span title="CSS3"><i class="fab fa-css3-alt"></i></span>
+                        <span title="PHP"><i class="fab fa-php"></i></span>
+                        <span title="Java"><i class="fab fa-java"></i></span>
+                        <span title="JavaScript"><i class="fab fa-js"></i></span>
+                        <span title="Python"><i class="fab fa-python"></i></span>
+                        <span title="Figma"><i class="fab fa-figma"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        
+        <section id="about-me-section" class="about-me-section container">
+            <div class="about-me-content">
+                
+                <div class="about-me-image-col">
+                    <img src="img/js.png" alt="Justin trabajando como Desarrollador de Sistemas" class="about-me-image">
+                </div>
+
+                <div class="about-me-text-col">
+                    <h2 data-i18n="aboutTitle">Acerca de Mí</h2>
+                    
+                    <p>Justin Soto</p>
+                    <p data-i18n="aboutDesc">
+                        Estudiante de "Desarrollo de Sistemas".Me apasiona
+                        crear, aprender y llevar mis ideas a la realidad a través
+                        de la programación y creatividad.
+                    </p>
+
+                    <div class="info-block">
+                        <h3 data-i18n="eduTitle">| Educación</h3>
+                        <p><strong data-i18n="eduInst">Instituto Superior de Maria Elena Moyano "ISMEM"</strong></p>
+                        <p data-i18n="eduCareer">Carrera de Desarrollo de Sistemas</p>
+                        <p class="small-text-secondary" data-i18n="eduStatus">Actualmente estudiando</p>
+                    </div>
+                    
+                    <div class="info-block">
+                        <h3 data-i18n="expTitle">| Experiencia</h3>
+                        <p><strong data-i18n="expRole">Desarrollador Junior / Prácticas</strong></p>
+                        <p data-i18n="expDesc">Desarrollo y mantenimiento de módulos para sistemas internos</p>
+                        <p class="small-text-secondary" data-i18n="expStatus">2025 - Actualmente</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3 data-i18n="skillsTitle">| Habilidades Técnicas</h3>
+                        <div class="skills-badges">
+                            <span class="skill-badge">SQL Server</span>
+                            <span class="skill-badge">HTML/CSS/JS</span>
+                            <span class="skill-badge" data-i18n="skillDB">Bases de Datos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="projects-section" class="projects-section">
+            <div class="container">
+                <h2 class="section-title-large" data-i18n="projectsTitle">Mis Proyectos</h2>
+                <p class="section-subtitle" data-i18n="projectsSubtitle">Algunos de los proyectos en los que he trabajado</p>
+
+                <div class="projects-grid">
+                    
+                    <div class="project-card">
+                        <div class="project-media">
+                            <img src="img/Flowey.png" alt="Sistema de Flores">
+                            <div class="play-button"><i class="fas fa-play"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <a href="https://justinsoto03.github.io/FLOWEY/" target="_blank" class="project-title-link">
+                            <h3 data-i18n="project1Title">Pagina de Floreria</h3>
+                            </a>
+                            <p data-i18n="project1Desc">Pagina web para una floreria local con catálogo de productos y sistema de pedidos en línea.</p>
+                            
+                            <div class="project-tech-badges">
+                                <span class="tech-badge">CSS3</span>
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">Visual Studio</span>
+                            </div>
+                            
+                            <a href="https://justinsoto03.github.io/FLOWEY/" target="_blank" class="project-link">
+                                <span data-i18n="viewProject">Ver Proyecto →</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-media">
+                            <img src="img/vs.png" alt="Plataforma E-learning"> 
+                            <div class="play-button"><i class="fas fa-play"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <a href="https://justinsoto03.github.io/MUNICIPALIDAD/" target="_blank" class="project-title-link">
+                                <h3 data-i18n="project2Title">Plataforma de Municipalidad</h3>
+                            </a>
+                            <p data-i18n="project2Desc">Desarrollo de un sistema web educativo con gestión de usuarios y cursos interactivos.</p>
+                            
+                            <div class="project-tech-badges">
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS3</span>
+                            </div>
+                            
+                            <a href="https://justinsoto03.github.io/MUNICIPALIDAD/" target="_blank" class="project-link">
+                                <span data-i18n="viewProject">Ver Proyecto →</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-media">
+                            <img src="img/app.png" alt="App Móvil de Pedidos">
+                        </div>
+                        <div class="project-info">
+                            <h3 data-i18n="project3Title">App Móvil de Pedidos</h3>
+                            <p data-i18n="project3Desc">Aplicación móvil para realizar pedidos en restaurantes locales con seguimiento en tiempo real.</p>
+                            
+                            <div class="project-tech-badges">
+                                <span class="tech-badge">Flutter</span>
+                                <span class="tech-badge">Dart</span>
+                                <span class="tech-badge">Firebase</span>
+                                <span class="tech-badge">Android/iOS</span>
+                            </div>
+                            
+                            <a href="https://justinsoto03.github.io/Timesuite/" target="_blank" class="project-link">
+                                <span data-i18n="viewProject">Ver Proyecto →</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        
+        <section id="services-section" class="services-section">
+            <div class="container">
+                <h2 class="section-title-large" data-i18n="servicesTitle">Mis Servicios</h2>
+                <p class="section-subtitle" data-i18n="servicesSubtitle">Lo que puedo hacer por ti</p>
+
+                <div class="services-grid">
+                    
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-terminal"></i></div>
+                        <h3 data-i18n="service1Title">Desarrollo Web</h3>
+                        <p data-i18n="service1Desc">Creación de aplicaciones web modernas y responsivas con las últimas tecnologías (React, Node.js, etc.).</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-cubes"></i></div>
+                        <h3 data-i18n="service2Title">Desarrollo de Sistemas</h3>
+                        <p data-i18n="service2Desc">Diseño e implementación de sistemas de software robustos y escalables para la gestión de datos.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-code-branch"></i></div>
+                        <h3 data-i18n="service3Title">Full Stack</h3>
+                        <p data-i18n="service3Desc">Soluciones completas desde el backend (servidores y bases de datos) hasta el frontend (interfaz de usuario).</p>
+                    </div>
+                    
+                </div>
+                
+                <a href="#" class="btn-main-contact btn-main-services" data-i18n="hireMeLink">
+                    Contratarme →
+                </a>
+                
+            </div>
+        </section>
+    </main>
+    
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-col about">
+                <h3>Justin</h3>
+                <p data-i18n="footerAboutDesc">Desarrollador de Sistemas y estudiante. Creando soluciones innovadoras con código.</p>
+            </div>
+
+            <div class="footer-col links">
+                <h4 data-i18n="footerLinksTitle">ENLACES RÁPIDOS</h4>
+                <ul>
+                    <li><a href="#" data-i18n="navInicio">Inicio</a></li>
+                    <li><a href="#projects-section" data-i18n="navProjects">Proyectos</a></li>
+                    <li><a href="#services-section" data-i18n="navServices">Servicios</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col social">
+                <h4 data-i18n="footerFollowTitle">SÍGUEME</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/you_888s/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://github.com/Justinsoto03" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footerCopyright">© 2025 Justin. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="js/script.js"></script> 
+</body>
+</html>
